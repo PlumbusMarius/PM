@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261206-123153-5ec8",
+      "title": "Penguinz Is Chilly",
+      "commanders": [
+        "Penguinz Is Chilly"
+      ],
+      "guild": {
+        "id": "F76938FA-EDDF-ED11-81A9-8FB5CFBE7766",
+        "name": "Toit Miekan Siipi Taisteluun",
+        "tag": "Bee"
+      },
+      "dateStart": "2026-12-06T04:31:53.000Z",
+      "dateEnd": "2026-12-06T05:38:26.792Z",
+      "dateLabel": "12/6/2026, 12:31:53 PM - 12/6/2026, 1:38:26 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261206-123153-5ec8",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 21,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 11,
+        "avgEnemySize": 42
+      }
+    },
     {
       "id": "20261129-110251-tnyt",
       "title": "Owlocution Lessons",
