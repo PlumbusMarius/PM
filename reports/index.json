@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-111351-ap9i",
+      "title": "So Chilly",
+      "commanders": [
+        "So Chilly"
+      ],
+      "guild": {
+        "id": "F76938FA-EDDF-ED11-81A9-8FB5CFBE7766",
+        "name": "Toit Miekan Siipi Taisteluun",
+        "tag": "Bee"
+      },
+      "dateStart": "2026-12-07T03:13:51.000Z",
+      "dateEnd": "2026-12-07T04:09:09.079Z",
+      "dateLabel": "12/7/2026, 11:13:51 AM - 12/7/2026, 12:09:09 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261207-111351-ap9i",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 16,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 35,
+        "avgEnemySize": 41
+      }
+    },
+    {
       "id": "20261206-222734-tugn",
       "title": "Enrique Roddriguez",
       "commanders": [
