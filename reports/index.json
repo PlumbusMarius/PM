@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261208-175636-ddmb",
+      "title": "Hime Utsumiya",
+      "commanders": [
+        "Hime Utsumiya"
+      ],
+      "guild": {
+        "id": "FE74034D-213F-E411-863C-E4115BDF481D",
+        "name": "Delayed",
+        "tag": "LATE"
+      },
+      "dateStart": "2026-12-08T09:56:36.000Z",
+      "dateEnd": "2026-12-08T10:50:52.112Z",
+      "dateLabel": "12/8/2026, 5:56:36 PM - 12/8/2026, 6:50:52 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261208-175636-ddmb",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Obsidian Sanctum",
+            "value": 21,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 21
+      }
+    },
+    {
       "id": "20261207-111351-ap9i",
       "title": "So Chilly",
       "commanders": [
