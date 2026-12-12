@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261212-205828-xh6c",
+      "title": "Pamela Iceley",
+      "commanders": [
+        "Pamela Iceley"
+      ],
+      "guild": {
+        "id": "EE472658-6F78-F111-BB23-1221ED2FB4CF",
+        "name": "Dishonorably Discharged From",
+        "tag": "RISE"
+      },
+      "dateStart": "2026-12-12T12:58:28.000Z",
+      "dateEnd": "2026-12-12T13:45:25.079Z",
+      "dateLabel": "12/12/2026, 8:58:28 PM - 12/12/2026, 9:45:25 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261212-205828-xh6c",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 40,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 6,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261210-210659-buim",
       "title": "Pamela Iceley",
       "commanders": [
