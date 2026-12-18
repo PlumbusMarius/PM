@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261218-124920-8pq6",
+      "title": "Penguinz Is Chilly",
+      "commanders": [
+        "Penguinz Is Chilly"
+      ],
+      "guild": {
+        "id": "016D9407-EDBB-EA11-81A8-83C7278578E0",
+        "name": "Stressin",
+        "tag": "PPT"
+      },
+      "dateStart": "2026-12-18T04:49:20.000Z",
+      "dateEnd": "2026-12-18T05:20:25.030Z",
+      "dateLabel": "12/18/2026, 12:49:20 PM - 12/18/2026, 1:20:25 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261218-124920-8pq6",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 7,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 29,
+        "avgEnemySize": 44
+      }
+    },
+    {
       "id": "20261218-000015-awe6",
       "title": "Sora Oi",
       "commanders": [
