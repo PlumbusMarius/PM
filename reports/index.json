@@ -9,6 +9,40 @@
   },
   "entries": [
     {
+      "id": "20261219-222819-tkjo",
+      "title": "Wîhok",
+      "commanders": [
+        "Wîhok"
+      ],
+      "guild": {
+        "id": "F76938FA-EDDF-ED11-81A9-8FB5CFBE7766",
+        "name": "Toit Miekan Siipi Taisteluun",
+        "tag": "Bee"
+      },
+      "dateStart": "2026-12-19T14:28:19.000Z",
+      "dateEnd": "2026-12-19T18:48:37.854Z",
+      "dateLabel": "12/19/2026, 10:28:19 PM - 12/20/2026, 2:48:37 AM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261219-222819-tkjo",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0.075,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 37,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 9,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261220-000458-obnu",
       "title": "Unknown Commander",
       "commanders": [],
