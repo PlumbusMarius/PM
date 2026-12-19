@@ -9,6 +9,38 @@
   },
   "entries": [
     {
+      "id": "20261220-000458-obnu",
+      "title": "Unknown Commander",
+      "commanders": [],
+      "guild": {
+        "id": "F88F5250-1A96-F111-BB22-12396678E461",
+        "name": "Sora To Nakama",
+        "tag": "GG"
+      },
+      "dateStart": "2026-12-19T16:04:58.000Z",
+      "dateEnd": "2026-12-19T16:52:34.680Z",
+      "dateLabel": "12/20/2026, 12:04:58 AM - 12/20/2026, 12:52:34 AM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261220-000458-obnu",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0.0967741935483871,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 28,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 4,
+        "avgEnemySize": 12
+      }
+    },
+    {
       "id": "20261219-210529-nphs",
       "title": "Wîhok",
       "commanders": [
