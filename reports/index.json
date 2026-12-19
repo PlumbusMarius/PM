@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261219-210529-nphs",
+      "title": "Wîhok",
+      "commanders": [
+        "Wîhok"
+      ],
+      "guild": {
+        "id": "F76938FA-EDDF-ED11-81A9-8FB5CFBE7766",
+        "name": "Toit Miekan Siipi Taisteluun",
+        "tag": "Bee"
+      },
+      "dateStart": "2026-12-19T13:05:29.000Z",
+      "dateEnd": "2026-12-19T14:02:32.076Z",
+      "dateLabel": "12/19/2026, 9:05:29 PM - 12/19/2026, 10:02:32 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261219-210529-nphs",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 47,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 24,
+        "avgEnemySize": 45
+      }
+    },
+    {
       "id": "20261218-124920-8pq6",
       "title": "Penguinz Is Chilly",
       "commanders": [
