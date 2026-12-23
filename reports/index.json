@@ -9,6 +9,36 @@
   },
   "entries": [
     {
+      "id": "20261223-000434-yajk",
+      "title": "Likeacheesecake, Xoe Guardian",
+      "commanders": [
+        "Likeacheesecake",
+        "Xoe Guardian"
+      ],
+      "guild": {
+        "id": "F88F5250-1A96-F111-BB22-12396678E461",
+        "name": "Sora To Nakama",
+        "tag": "GG"
+      },
+      "dateStart": "2026-12-22T16:04:34.000Z",
+      "dateEnd": "2026-12-23T05:22:23.804Z",
+      "dateLabel": "12/23/2026, 12:04:34 AM - 12/23/2026, 1:22:23 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261223-000434-yajk",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 22,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 18,
+        "avgEnemySize": 35
+      }
+    },
+    {
       "id": "20261220-202343-fz67",
       "title": "Fyraá",
       "commanders": [
