@@ -5,9 +5,38 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.35.0"
+    "version": "3.36.0"
   },
   "entries": [
+    {
+      "id": "20261224-142426-2dpv",
+      "title": "Turnip Clone",
+      "commanders": [
+        "Turnip Clone"
+      ],
+      "guild": {
+        "id": "1A4E2524-212A-ED11-8466-122223FBD123",
+        "name": null,
+        "tag": null
+      },
+      "dateStart": "2026-12-24T06:24:26.000Z",
+      "dateEnd": "2026-12-24T06:59:52.288Z",
+      "dateLabel": "12/24/2026, 2:24:26 PM - 12/24/2026, 2:59:52 PM",
+      "url": "https://PlumbusMarius.github.io/PM/?report=20261224-142426-2dpv",
+      "publishedBy": "PlumbusMarius",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 8,
+        "avgEnemySize": 15
+      }
+    },
     {
       "id": "20261223-212658-rng1",
       "title": "Henri Ducart",
